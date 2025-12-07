@@ -5,6 +5,15 @@ Os testes automatizam fluxos reais no site **Phooto Brasil**, simulando o compor
 
 ---
 
+# Equipe
+- Eduardo Augusto
+- João Paulo
+- João Pedro
+- José Hilton
+- Wyddenberg Thallys
+
+---
+
 ## 📂 Estrutura do Projeto
 
 ```
@@ -44,12 +53,6 @@ Dentro da pasta do trabalho, instale as dependências:
 
 ```sh
 npm install
-```
-
-Em seguida, instale os navegadores do Playwright:
-
-```sh
-npx playwright install
 ```
 
 ---
